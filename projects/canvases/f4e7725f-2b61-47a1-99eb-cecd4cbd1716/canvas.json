@@ -1,0 +1,29 @@
+{
+ "canvasId": "f4e7725f-2b61-47a1-99eb-cecd4cbd1716",
+ "title": "Ürün Atölyesi — Ürün Kataloğu (5 Aralık 2026)",
+ "createdAt": "2026-12-05T11:10:35.960Z",
+ "updatedAt": "2026-12-09T08:32:41.829Z",
+ "contributors": [
+  "5f375910-3b6e-4a83-80c7-8436e20158ac"
+ ],
+ "assets": [
+  "p1-kapak.png",
+  "p1-ozet.png",
+  "p1-icerik.png",
+  "p2-kapak.png",
+  "p2-net.png",
+  "p2-sayfalar.png",
+  "p3-kapak.png",
+  "p3-sosyal.png",
+  "p3-duzenleme.png",
+  "p4-1.png",
+  "p4-2.png",
+  "p4-3.png",
+  "p5-1.png",
+  "p5-2.png",
+  "p5-3.png",
+  "p6-1.png",
+  "p6-2.png",
+  "p6-3.png"
+ ]
+}

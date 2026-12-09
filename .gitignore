@@ -1,0 +1,8 @@
+# never commit secrets
+*.env
+.env*
+.dev.vars*
+*secret*
+*token*.txt
+BOT_TOKEN*
+node_modules/
